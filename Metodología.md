@@ -13,7 +13,7 @@ Como ya se mencionó, para esta práctica se utilizó `OpenMP`, por lo que para 
 
 En caso de que los hilos no se definan, `OpenMP `puede usar un valor predeterminado.
 
-Es importante recalcar que `OpenMp `depende también del sistema operativo y este interactúa con el dispositivo, es decir el hardware, por lo que se tiene en cuenta el **CPU**y **GPUs**para poder trabajar de forma correcta con los hilos.
+Es importante recalcar que `OpenMp `depende también del sistema operativo y este interactúa con el dispositivo, es decir el hardware, por lo que se tiene en cuenta el **CPU**y **GPUs** para poder trabajar de forma correcta con los hilos.
 
 ### Paralelización:
 En esta práctica se utiliza paralelización de tareas, pero primero se debe definir que es la paralelización. La paralelización es una técnica para poder dividir una tarea grande en pequeñas tareas, las cuales pueden ser ejecutadas al mismo tiempo, esto se hace en los diferentes núcleos con los que cuente el dispositivo donde se está ejecutando el programa. Esto puede hacerse por diferentes motivos como lo pueden ser la reducción de tiempo, rapidez y eficiencia.
